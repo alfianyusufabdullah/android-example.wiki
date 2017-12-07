@@ -1,3 +1,3 @@
-![quluq quluq](https://www.shareicon.net/data/512x512/2015/10/17/657343_cat_512x512.png)
+![quluq quluq](https://pbs.twimg.com/profile_images/875443327835025408/ZvmtaSXW_400x400.jpg)
 
 ## Welcome to the Android Example wiki!
